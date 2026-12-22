@@ -1,0 +1,80 @@
+{
+  "rows": 13393,
+  "columns": 12,
+  "duplicate_rows": 0,
+  "rows_without_missing_values": 2206,
+  "class_counts": {
+    "A": 3348,
+    "B": 3347,
+    "C": 3349,
+    "D": 3349
+  },
+  "missing_count": {
+    "age": 2009,
+    "height_cm": 2009,
+    "weight_kg": 2009,
+    "body fat_%": 2009,
+    "diastolic": 2009,
+    "systolic": 2009,
+    "gripForce": 2009,
+    "sit and bend forward_cm": 2009,
+    "sit-ups counts": 2009,
+    "broad jump_cm": 2009,
+    "gender": 2009
+  },
+  "missing_percent": {
+    "age": 15.0,
+    "height_cm": 15.0,
+    "weight_kg": 15.0,
+    "body fat_%": 15.0,
+    "diastolic": 15.0,
+    "systolic": 15.0,
+    "gripForce": 15.0,
+    "sit and bend forward_cm": 15.0,
+    "sit-ups counts": 15.0,
+    "broad jump_cm": 15.0,
+    "gender": 15.0
+  },
+  "numeric_range": {
+    "age": [
+      21.0,
+      64.0
+    ],
+    "height_cm": [
+      125.0,
+      193.8
+    ],
+    "weight_kg": [
+      31.9,
+      138.1
+    ],
+    "body fat_%": [
+      3.0,
+      54.9
+    ],
+    "diastolic": [
+      0.0,
+      156.2
+    ],
+    "systolic": [
+      0.0,
+      201.0
+    ],
+    "gripForce": [
+      0.0,
+      70.4
+    ],
+    "sit and bend forward_cm": [
+      -25.0,
+      213.0
+    ],
+    "sit-ups counts": [
+      0.0,
+      80.0
+    ],
+    "broad jump_cm": [
+      0.0,
+      303.0
+    ]
+  }
+}

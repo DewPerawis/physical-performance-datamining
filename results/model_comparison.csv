@@ -1,0 +1,6 @@
+model,cv_accuracy_mean,cv_accuracy_std,cv_macro_f1_mean,cv_macro_f1_std,cv_mcc_mean,cv_mcc_std,cv_roc_auc_ovr_mean,cv_roc_auc_ovr_std,test_accuracy,test_macro_f1,test_mcc,test_roc_auc_ovr
+HistGradientBoosting,0.6590,0.0085,0.6582,0.0081,0.5467,0.0116,0.8748,0.0045,0.6726,0.6708,0.5660,0.8822
+Random Forest,0.6506,0.0122,0.6488,0.0119,0.5357,0.0162,0.8685,0.0058,0.6667,0.6651,0.5573,0.8773
+Decision Tree,0.5527,0.0070,0.5544,0.0067,0.4041,0.0094,0.7230,0.0029,0.5808,0.5811,0.4416,0.7455
+Logistic Regression,0.5525,0.0045,0.5480,0.0040,0.4038,0.0061,0.8055,0.0032,0.5521,0.5467,0.4034,0.8088
+K-Nearest Neighbors,0.5450,0.0184,0.5474,0.0182,0.3974,0.0244,0.7949,0.0120,0.5674,0.5682,0.4277,0.8100

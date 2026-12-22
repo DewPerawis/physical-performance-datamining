@@ -1,0 +1,136 @@
+{
+  "model": "HistGradientBoosting",
+  "selected_by": "highest mean macro-F1 in 5-fold cross-validation",
+  "train_rows": 10714,
+  "test_rows": 2679,
+  "test_classification_report": {
+    "A": {
+      "precision": 0.6529,
+      "recall": 0.8284,
+      "f1-score": 0.7303,
+      "support": 670.0
+    },
+    "B": {
+      "precision": 0.5329,
+      "recall": 0.5202,
+      "f1-score": 0.5265,
+      "support": 669.0
+    },
+    "C": {
+      "precision": 0.6585,
+      "recall": 0.5612,
+      "f1-score": 0.606,
+      "support": 670.0
+    },
+    "D": {
+      "precision": 0.8645,
+      "recall": 0.7806,
+      "f1-score": 0.8204,
+      "support": 670.0
+    },
+    "accuracy": 0.6726,
+    "macro avg": {
+      "precision": 0.6772,
+      "recall": 0.6726,
+      "f1-score": 0.6708,
+      "support": 2679.0
+    },
+    "weighted avg": {
+      "precision": 0.6773,
+      "recall": 0.6726,
+      "f1-score": 0.6708,
+      "support": 2679.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "rows_are_actual": [
+      [
+        555,
+        89,
+        25,
+        1
+      ],
+      [
+        194,
+        348,
+        96,
+        31
+      ],
+      [
+        82,
+        162,
+        376,
+        50
+      ],
+      [
+        19,
+        54,
+        74,
+        523
+      ]
+    ]
+  },
+  "permutation_importance": [
+    {
+      "feature": "sit and bend forward_cm",
+      "mean": 0.2113,
+      "std": 0.0096
+    },
+    {
+      "feature": "sit-ups counts",
+      "mean": 0.1785,
+      "std": 0.0048
+    },
+    {
+      "feature": "age",
+      "mean": 0.1005,
+      "std": 0.0035
+    },
+    {
+      "feature": "weight_kg",
+      "mean": 0.0728,
+      "std": 0.0033
+    },
+    {
+      "feature": "body fat_%",
+      "mean": 0.0545,
+      "std": 0.0073
+    },
+    {
+      "feature": "gripForce",
+      "mean": 0.0508,
+      "std": 0.003
+    },
+    {
+      "feature": "broad jump_cm",
+      "mean": 0.0295,
+      "std": 0.0045
+    },
+    {
+      "feature": "gender",
+      "mean": 0.0164,
+      "std": 0.0023
+    },
+    {
+      "feature": "height_cm",
+      "mean": 0.0099,
+      "std": 0.0053
+    },
+    {
+      "feature": "systolic",
+      "mean": 0.0005,
+      "std": 0.0031
+    },
+    {
+      "feature": "diastolic",
+      "mean": -0.0033,
+      "std": 0.0023
+    }
+  ]
+}
